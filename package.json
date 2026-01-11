@@ -1,0 +1,26 @@
+{
+  "name": "@acme/billing-service",
+  "version": "5.8.0",
+  "description": "Invoice generation and billing management service",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["acme", "billing", "invoices"],
+  "license": "PROPRIETARY",
+  "dependencies": {
+    "@acme/auth-lib": "^4.2.0",
+    "@acme/contracts": "^2.4.0",
+    "@acme/shared-domain": "^3.1.0",
+    "express": "^4.18.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.0",
+    "@types/uuid": "^9.0.0",
+    "typescript": "^5.3.0"
+  }
+}
